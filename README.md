@@ -1,5 +1,6 @@
 # WorldSonus: Bringing Sound to Worlds
 
+![Accepted at ICLR 2027](https://img.shields.io/badge/ICLR%202027-Accepted-254c78?style=flat-square)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.08760-b31b1b?style=flat-square)](https://arxiv.org/abs/2610.08760)
 [![Demo Page](https://img.shields.io/badge/Demo-Page-2563eb?style=flat-square)](https://noizai.github.io/WorldSonus/)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue?style=flat-square)](https://huggingface.co/FF2416/WorldSonus)
@@ -12,7 +13,9 @@ during a sequence.
 
 ## Demo
 
-https://github.com/user-attachments/assets/60487f76-9340-4cb8-81aa-ba13f94b12e9
+[![Watch the WorldSonus demo, accepted at ICLR 2027](docs/media/demo-iclr2027.jpg)](https://noizai.github.io/WorldSonus/#demo)
+
+[Watch the demo](https://noizai.github.io/WorldSonus/#demo) · [Download the full overview (MP4)](https://raw.githubusercontent.com/NoizAI/WorldSonus/main/docs/media/overview.mp4)
 
 ## Overview
 
