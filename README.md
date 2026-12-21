@@ -24,12 +24,7 @@ during a sequence.
 
 ## Demo
 
-[![WorldSonus Demo (ICLR 2027)](docs/media/demo-iclr2027.jpg)](https://noizai.github.io/WorldSonus/#demo)
-
-<p align="center">
-  <a href="https://noizai.github.io/WorldSonus/#demo">Watch on the Project Page</a> ·
-  <a href="https://raw.githubusercontent.com/NoizAI/WorldSonus/main/docs/media/overview.mp4">Download Full Overview (MP4)</a>
-</p>
+https://github.com/user-attachments/assets/60487f76-9340-4cb8-81aa-ba13f94b12e9
 
 ## Overview
 
