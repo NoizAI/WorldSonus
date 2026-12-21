@@ -1,21 +1,35 @@
+<div align="center">
+
 # WorldSonus: Bringing Sound to Worlds
 
-![Accepted at ICLR 2027](https://img.shields.io/badge/ICLR%202027-Accepted-254c78?style=flat-square)
-[![arXiv](https://img.shields.io/badge/arXiv-2610.08760-b31b1b?style=flat-square)](https://arxiv.org/abs/2610.08760)
-[![Demo Page](https://img.shields.io/badge/Demo-Page-2563eb?style=flat-square)](https://noizai.github.io/WorldSonus/)
-[![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue?style=flat-square)](https://huggingface.co/FF2416/WorldSonus)
-[![License](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey?style=flat-square)](LICENSE)
+<h3>ICLR 2027</h3>
+
+<p>
+  <a href="https://noizai.github.io/WorldSonus/"><img src="https://img.shields.io/badge/Project%20Page-WorldSonus-254c78?style=flat-square&logo=googlechrome&logoColor=white" alt="Project Page"></a>
+  <a href="https://arxiv.org/abs/2610.08760"><img src="https://img.shields.io/badge/arXiv-2610.08760-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://huggingface.co/FF2416/WorldSonus"><img src="https://img.shields.io/badge/Hugging%20Face-Weights-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC_BY--NC_4.0-526071?style=flat-square" alt="License"></a>
+</p>
+
+</div>
 
 **WorldSonus brings synchronized, controllable stereo sound to visual worlds.**
 Our causal autoregressive diffusion model generates audio in 100 ms chunks,
 combining fine-grained visual motion with text instructions that can change
 during a sequence.
 
+## News
+
+- **2026-12.** **WorldSonus** is accepted to **ICLR 2027**!
+
 ## Demo
 
-[![Watch the WorldSonus demo, accepted at ICLR 2027](docs/media/demo-iclr2027.jpg)](https://noizai.github.io/WorldSonus/#demo)
+[![WorldSonus Demo (ICLR 2027)](docs/media/demo-iclr2027.jpg)](https://noizai.github.io/WorldSonus/#demo)
 
-[Watch the demo](https://noizai.github.io/WorldSonus/#demo) · [Download the full overview (MP4)](https://raw.githubusercontent.com/NoizAI/WorldSonus/main/docs/media/overview.mp4)
+<p align="center">
+  <a href="https://noizai.github.io/WorldSonus/#demo">Watch on the Project Page</a> ·
+  <a href="https://raw.githubusercontent.com/NoizAI/WorldSonus/main/docs/media/overview.mp4">Download Full Overview (MP4)</a>
+</p>
 
 ## Overview
 
@@ -99,13 +113,10 @@ for their open research and tools.
 ## Citation
 
 ```bibtex
-@misc{fang2026worldsonus,
+@inproceedings{fang2027worldsonus,
   title={WorldSonus: Bringing Sound to Worlds},
   author={Pengjun Fang and Jingyi Fa and Kam Man Wu and Jiaming Wang and Haoyuan Huang and Yaguang Wu and Xiangjun Huang and Ziyang Ma and Weijia Chen and Hongyu Liu and Zeyue Tian and Qifeng Chen},
-  year={2026},
-  eprint={2610.08760},
-  archivePrefix={arXiv},
-  primaryClass={cs.SD},
-  url={https://arxiv.org/abs/2610.08760}
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
 }
 ```
